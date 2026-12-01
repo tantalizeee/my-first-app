@@ -1,0 +1,44 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+  margin: 0;
+  padding: 0;
+  color: #f0f0f0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  /* 50% dark overlay over the background image */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('./assets/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+section {
+  margin: 26px 0;
+}
+
+/* Page container, shared by every routed page. */
+.resume {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 32px;
+  background: rgba(15, 15, 15, 0.90);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+/* Shared heading style, used by several components. */
+.section-title {
+  color: #a3e635;
+  border-bottom: 1px solid #333333;
+  padding-bottom: 6px;
+  text-transform: uppercase;
+  font-size: 1.15rem;
+}
+
+@media (max-width: 600px) {
+  .resume {
+    margin: 12px;
+    padding: 18px;
+  }
+}
